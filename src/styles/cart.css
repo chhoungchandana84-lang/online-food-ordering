@@ -1,0 +1,140 @@
+.sidebar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.shopping-cart, .checkout-section, .order-list, .order-details {
+  background: var(--card-bg);
+  padding: 1.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.cart-item-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-item-controls button {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--border);
+  background: #f1f3f5;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-remove {
+  background: #ffe3e3 !important;
+  color: #c92a2a;
+}
+
+.cart-summary {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 2px solid var(--border);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+
+.grand-total {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.form-group input, .form-group textarea, .form-group select {
+  padding: 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.error-text {
+  color: #dc3545;
+  font-size: 0.82rem;
+}
+
+.success-banner {
+  background: #d1e7dd;
+  color: #0f5132;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin-top: 0.75rem;
+}
+
+.btn-submit {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-submit:disabled {
+  background: #adb5bd;
+  cursor: not-allowed;
+}
+
+.order-card {
+  padding: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-top: 0.75rem;
+  cursor: pointer;
+}
+
+.order-card.selected {
+  border-color: var(--primary);
+  background: #fff4e6;
+}
+
+.order-card-top, .details-header, .details-items li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-box {
+  background: #f1f3f5;
+  padding: 0.75rem;
+  border-radius: 6px;
+  margin: 1rem 0;
+}
+
+.details-items {
+  list-style: none;
+  margin: 0.5rem 0;
+}
+
+.details-items li {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
